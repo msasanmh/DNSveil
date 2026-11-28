@@ -1,15 +1,14 @@
 # Hagezi DNS Blocklists
-https://raw.githubusercontent.com/hagezi/dns-blocklists/main/hosts/pro.txt
-https://raw.githubusercontent.com/hagezi/dns-blocklists/main/hosts/multi.txt
-https://raw.githubusercontent.com/hagezi/dns-blocklists/main/hosts/ultimate.txt
+https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/wildcard/pro-onlydomains.txt
+https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/wildcard/multi-onlydomains.txt
+https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/wildcard/ultimate-onlydomains.txt
 
 # Universal Hostlists
 https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 https://adaway.org/hosts.txt
 
-# Abuse.ch Feeds
-https://urlhaus.abuse.ch/downloads/hostfile/
-https://threatfox.abuse.ch/downloads/hostfile/
+# NetAPI Compromised Domains (replaces the abuse.ch hostfiles, which answer HTTP 410)
+https://netapi.com/api2/netapi-compromised-domains.txt
 
 # OpenPhish
 https://raw.githubusercontent.com/openphish/public_feed/master/feed.txt
@@ -22,7 +21,6 @@ https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 
 # Spamhaus DROP/EDROP
 https://www.spamhaus.org/drop/drop.txt
-https://www.spamhaus.org/drop/edrop.txt
 
 # Emerging Threats – community extracted
 https://hosts.tweedge.net/malicious.txt
